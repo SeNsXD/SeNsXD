@@ -16,19 +16,28 @@ I enjoy experimenting with ideas, exploring software, and turning random thought
 
 <table>
   <tr>
-    <td width="33.33%" valign="top">
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/SeNsXD/Vzon-Launcher">Vzon Launcher</a></h4>
+      <p><b>A calmer, more personal Android home screen.</b></p>
+      <a href="https://github.com/SeNsXD/Vzon-Launcher"><img src="https://raw.githubusercontent.com/SeNsXD/Vzon-Launcher/main/assets/vzon_launcher_hero.png" alt="Vzon Launcher home screen, app drawer, and news feed" width="100%" /></a>
+      <p>Bring your apps, widgets, feeds, SmartType, and flexible customization together in one thoughtful launcher. The public repo is the home for downloads, release notes, and community feedback.</p>
+      <p><code>Android</code> &bull; <code>Kotlin</code> &bull; <code>Jetpack Compose</code></p>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/SeNsXD/Recall">Recall</a></h4>
       <p><b>Your memory. Your device. Your control.</b></p>
       <p>An offline-first personal memory app with an integrated on-device assistant (Echo) that never phones home. Notes, documents, passwords, locations, receipts, and spending analytics — 100% private and hardware-encrypted.</p>
       <p><code>Android</code> &bull; <code>Kotlin</code> &bull; <code>Jetpack Compose</code> &bull; <code>Offline-First</code></p>
     </td>
-    <td width="33.33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/SeNsXD/Swift-Tab">Swift Tab</a></h4>
       <p><b>A sleek taskbar companion for Windows 11 &amp; 10.</b></p>
       <p>Docks directly into your Windows taskbar with live interactive pills for media controls, weather forecasts, clipboard history, file shelf, and earbud battery levels. Lightweight native Rust.</p>
       <p><code>Windows 11 / 10</code> &bull; <code>Rust</code> &bull; <code>Direct2D</code> &bull; <code>Slint</code></p>
     </td>
-    <td width="33.33%" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/SeNsXD/GymBros">GymBros</a></h4>
       <p><b>A modern fitness app that makes workout tracking engaging.</b></p>
       <p>Log sets, reps, PRs, and cardio with in-workout Spotify controls, Daily Quests, XP leveling, custom Move time rings, and encrypted Google Drive cloud backup.</p>
@@ -36,7 +45,6 @@ I enjoy experimenting with ideas, exploring software, and turning random thought
     </td>
   </tr>
 </table>
-
 ---
 
 ### Stack &amp; Explorations
@@ -49,7 +57,7 @@ I enjoy experimenting with ideas, exploring software, and turning random thought
 
 ### Connect
 
-- **Discord:** [Join the Discord](https://discord.gg/X9b6TSYdVk)
+- **Discord:** [Join the Discord](https://discord.gg/6MDtfNUqnt)
 - **Portfolio:** [rishabh-portfolio](https://rishabh-portfolio-wheat.vercel.app/)
 - **X (Twitter):** [@rixh4bh](https://x.com/rixh4bh)
 - **YouTube:** [@xdNOTLabs](https://www.youtube.com/@xdNOTLabs)
