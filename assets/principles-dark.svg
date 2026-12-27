@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#060608"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .kicker { font-size: 10.5px; font-weight: 600; letter-spacing: 1.8px; fill: #6b717c; }
+      .heading { font-size: 19px; font-weight: 600; letter-spacing: -0.3px; fill: #f5f5f7; }
+      .body { font-size: 13.5px; font-weight: 400; fill: #8b909a; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="174.5" rx="18" fill="url(#bg)" stroke="url(#border)" stroke-width="1.25"/>
+
+  <g class="font">
+    <g transform="translate(56, 0)">
+      <text y="54" class="kicker">01&#160;&#160;·&#160;&#160;NATIVE FEEL</text>
+      <text y="88" class="heading">Designed for the platform.</text>
+      <text y="116" class="body">Fluid motion, calm surfaces, and thoughtful</text>
+      <text y="136" class="body">details that feel right at home.</text>
+    </g>
+
+    <line x1="400" y1="36" x2="400" y2="140" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(452, 0)">
+      <text y="54" class="kicker">02&#160;&#160;·&#160;&#160;PRIVATE BY DESIGN</text>
+      <text y="88" class="heading">Your data stays yours.</text>
+      <text y="116" class="body">Local-first workflows and on-device storage.</text>
+      <text y="136" class="body">No ads, no noise, no clutter.</text>
+    </g>
+
+    <line x1="800" y1="36" x2="800" y2="140" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(852, 0)">
+      <text y="54" class="kicker">03&#160;&#160;·&#160;&#160;FOCUSED CRAFT</text>
+      <text y="88" class="heading">Built for everyday flow.</text>
+      <text y="116" class="body">Lightweight apps shaped to do one job</text>
+      <text y="136" class="body">well and stay out of your way.</text>
+    </g>
+  </g>
+</svg>

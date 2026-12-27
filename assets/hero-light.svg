@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="600" y1="0" x2="600" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbfbfd"/>
+      <stop offset="100%" stop-color="#f2f2f5"/>
+    </linearGradient>
+    <radialGradient id="keyLight" cx="50%" cy="-12%" r="72%" fx="50%" fy="-12%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#dbeafe" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f2f2f5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wordmark" x1="0" y1="112" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111113"/>
+      <stop offset="72%" stop-color="#1d1d1f"/>
+      <stop offset="100%" stop-color="#55555c"/>
+    </linearGradient>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 2.6px; fill: #515158; }
+      .hero { font-size: 86px; font-weight: 700; letter-spacing: -3.2px; }
+      .tagline { font-size: 20px; font-weight: 400; letter-spacing: -0.2px; fill: #6e6e73; }
+      .idx { font-size: 10px; font-weight: 600; letter-spacing: 1.6px; fill: #8e8e93; }
+      .app { font-size: 15px; font-weight: 600; letter-spacing: -0.2px; fill: #1d1d1f; }
+      .plat { font-size: 11.5px; font-weight: 400; letter-spacing: 0.2px; fill: #6e6e73; }
+    </style>
+  </defs>
+
+  <!-- Outer porcelain slab -->
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="22" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="22" fill="url(#keyLight)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="22" stroke="#000000" stroke-opacity="0.08" stroke-width="1.25"/>
+
+  <!-- Brand eyebrow pill -->
+  <g transform="translate(526, 52)">
+    <rect width="148" height="30" rx="15" fill="#000000" fill-opacity="0.035" stroke="#000000" stroke-opacity="0.09" stroke-width="1"/>
+    <g transform="translate(16, 8)" fill="#1d1d1f">
+      <rect x="0" y="0" width="2.4" height="2.4" rx="0.5" fill-opacity="0.95"/>
+      <rect x="11.2" y="0" width="2.4" height="2.4" rx="0.5" fill-opacity="0.5"/>
+      <rect x="2.8" y="2.8" width="2.4" height="2.4" rx="0.5" fill-opacity="0.82"/>
+      <rect x="8.4" y="2.8" width="2.4" height="2.4" rx="0.5" fill-opacity="0.72"/>
+      <rect x="5.6" y="5.6" width="2.4" height="2.4" rx="0.5" fill-opacity="1"/>
+      <rect x="2.8" y="8.4" width="2.4" height="2.4" rx="0.5" fill-opacity="0.72"/>
+      <rect x="8.4" y="8.4" width="2.4" height="2.4" rx="0.5" fill-opacity="0.82"/>
+      <rect x="0" y="11.2" width="2.4" height="2.4" rx="0.5" fill-opacity="0.5"/>
+      <rect x="11.2" y="11.2" width="2.4" height="2.4" rx="0.5" fill-opacity="0.95"/>
+    </g>
+    <text x="41" y="19" class="font eyebrow">XDNOT-LABS</text>
+  </g>
+
+  <!-- Primary wordmark & statement -->
+  <text x="600" y="196" text-anchor="middle" fill="url(#wordmark)" class="font hero">SeNsXD</text>
+  <text x="600" y="241" text-anchor="middle" class="font tagline">Thoughtful software, <tspan fill="#1d1d1f" font-weight="500">built for the fun of it.</tspan></text>
+
+  <!-- Hairline divider -->
+  <line x1="60" y1="292" x2="1140" y2="292" stroke="#000000" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- 5-App Product Index Strip (exact order) -->
+  <g class="font" text-anchor="middle">
+    <g transform="translate(168, 0)">
+      <text y="324" class="idx">01</text>
+      <text y="346" class="app">Swift Tab</text>
+      <text y="366" class="plat">Windows</text>
+    </g>
+    <line x1="276" y1="316" x2="276" y2="368" stroke="#000000" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(384, 0)">
+      <text y="324" class="idx">02</text>
+      <text y="346" class="app">Vzon</text>
+      <text y="366" class="plat">Android</text>
+    </g>
+    <line x1="492" y1="316" x2="492" y2="368" stroke="#000000" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(600, 0)">
+      <text y="324" class="idx">03</text>
+      <text y="346" class="app">Content Dock</text>
+      <text y="366" class="plat">Windows</text>
+    </g>
+    <line x1="708" y1="316" x2="708" y2="368" stroke="#000000" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(816, 0)">
+      <text y="324" class="idx">04</text>
+      <text y="346" class="app">GymBros</text>
+      <text y="366" class="plat">Android</text>
+    </g>
+    <line x1="924" y1="316" x2="924" y2="368" stroke="#000000" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(1032, 0)">
+      <text y="324" class="idx">05</text>
+      <text y="346" class="app">Recall</text>
+      <text y="366" class="plat">Android</text>
+    </g>
+  </g>
+</svg>
