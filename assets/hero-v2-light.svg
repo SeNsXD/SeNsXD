@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="52%" stop-color="#f8f7fc"/>
+      <stop offset="100%" stop-color="#fff7f7"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="14%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="88%" cy="20%" r="52%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coralGlow" cx="76%" cy="98%" r="44%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="emeraldGlow" cx="24%" cy="100%" r="42%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0" y1="112" x2="0" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="70%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="tagAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#6d28d9"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#4f46e5"/></linearGradient>
+    <linearGradient id="bar2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0891b2"/><stop offset="100%" stop-color="#2563eb"/></linearGradient>
+    <linearGradient id="bar3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#e11d48"/><stop offset="100%" stop-color="#ea580c"/></linearGradient>
+    <linearGradient id="bar4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#059669"/><stop offset="100%" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="bar5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="22"/>
+    </clipPath>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 2.6px; fill: #334155; }
+      .hero { font-size: 86px; font-weight: 700; letter-spacing: -3.2px; }
+      .tagline { font-size: 20px; font-weight: 400; letter-spacing: -0.2px; fill: #475569; }
+      .idx { font-size: 10px; font-weight: 700; letter-spacing: 1.6px; }
+      .app { font-size: 15px; font-weight: 600; letter-spacing: -0.2px; fill: #0f172a; }
+      .plat { font-size: 11.5px; font-weight: 400; letter-spacing: 0.2px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <rect width="1200" height="400" fill="url(#cyanGlow)"/>
+    <rect width="1200" height="400" fill="url(#violetGlow)"/>
+    <rect width="1200" height="400" fill="url(#emeraldGlow)"/>
+    <rect width="1200" height="400" fill="url(#coralGlow)"/>
+    <circle cx="600" cy="175" r="240" stroke="#0f172a" stroke-opacity="0.04" stroke-width="1"/>
+    <circle cx="600" cy="175" r="360" stroke="#0f172a" stroke-opacity="0.03" stroke-width="1"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="398.5" rx="22" stroke="url(#borderGrad)" stroke-width="1.25"/>
+
+  <g transform="translate(526, 52)">
+    <rect width="148" height="30" rx="15" fill="#ffffff" fill-opacity="0.75" stroke="#0f172a" stroke-opacity="0.10" stroke-width="1"/>
+    <g transform="translate(16, 8)">
+      <rect x="0" y="0" width="2.4" height="2.4" rx="0.6" fill="#0891b2"/>
+      <rect x="11.2" y="0" width="2.4" height="2.4" rx="0.6" fill="#7c3aed"/>
+      <rect x="2.8" y="2.8" width="2.4" height="2.4" rx="0.6" fill="#0284c7"/>
+      <rect x="8.4" y="2.8" width="2.4" height="2.4" rx="0.6" fill="#4f46e5"/>
+      <rect x="5.6" y="5.6" width="2.4" height="2.4" rx="0.6" fill="#9333ea"/>
+      <rect x="2.8" y="8.4" width="2.4" height="2.4" rx="0.6" fill="#4f46e5"/>
+      <rect x="8.4" y="8.4" width="2.4" height="2.4" rx="0.6" fill="#db2777"/>
+      <rect x="0" y="11.2" width="2.4" height="2.4" rx="0.6" fill="#4338ca"/>
+      <rect x="11.2" y="11.2" width="2.4" height="2.4" rx="0.6" fill="#e11d48"/>
+    </g>
+    <text x="41" y="19" class="font eyebrow">XDNOT-LABS</text>
+  </g>
+
+  <text x="600" y="196" text-anchor="middle" fill="url(#wordmark)" class="font hero">SeNsXD</text>
+  <text x="600" y="241" text-anchor="middle" class="font tagline">Thoughtful software, <tspan fill="url(#tagAccent)" font-weight="600">built for the fun of it.</tspan></text>
+
+  <line x1="60" y1="288" x2="1140" y2="288" stroke="#0f172a" stroke-opacity="0.09" stroke-width="1"/>
+
+  <g class="font" text-anchor="middle">
+    <g transform="translate(168, 0)">
+      <rect x="-18" y="302" width="36" height="3" rx="1.5" fill="url(#bar1)"/>
+      <text y="325" class="idx" fill="#0284c7">01</text>
+      <text y="347" class="app">Swift Tab</text>
+      <text y="367" class="plat">Windows</text>
+    </g>
+    <line x1="276" y1="316" x2="276" y2="368" stroke="#0f172a" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(384, 0)">
+      <rect x="-18" y="302" width="36" height="3" rx="1.5" fill="url(#bar2)"/>
+      <text y="325" class="idx" fill="#0891b2">02</text>
+      <text y="347" class="app">Vzon</text>
+      <text y="367" class="plat">Android</text>
+    </g>
+    <line x1="492" y1="316" x2="492" y2="368" stroke="#0f172a" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(600, 0)">
+      <rect x="-18" y="302" width="36" height="3" rx="1.5" fill="url(#bar3)"/>
+      <text y="325" class="idx" fill="#e11d48">03</text>
+      <text y="347" class="app">Content Dock</text>
+      <text y="367" class="plat">Windows</text>
+    </g>
+    <line x1="708" y1="316" x2="708" y2="368" stroke="#0f172a" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(816, 0)">
+      <rect x="-18" y="302" width="36" height="3" rx="1.5" fill="url(#bar4)"/>
+      <text y="325" class="idx" fill="#059669">04</text>
+      <text y="347" class="app">GymBros</text>
+      <text y="367" class="plat">Android</text>
+    </g>
+    <line x1="924" y1="316" x2="924" y2="368" stroke="#0f172a" stroke-opacity="0.08" stroke-width="1"/>
+
+    <g transform="translate(1032, 0)">
+      <rect x="-18" y="302" width="36" height="3" rx="1.5" fill="url(#bar5)"/>
+      <text y="325" class="idx" fill="#7c3aed">05</text>
+      <text y="347" class="app">Recall</text>
+      <text y="367" class="plat">Android</text>
+    </g>
+  </g>
+</svg>
