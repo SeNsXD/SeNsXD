@@ -21,7 +21,7 @@
       <p><sub><b>01 &nbsp;&middot;&nbsp; WINDOWS</b></sub></p>
       <h3>Swift Tab</h3>
       <p><b>Your taskbar, alive.</b></p>
-      <p><a href="https://github.com/SeNsXD/Swift-Tab"><img src="assets/projects/swift-tab-hero-v2.jpg" alt="Swift Tab hero preview showing Weather, Digital Wellbeing, Media, Quick Convert, Bluetooth Battery, and live Windows taskbar strip" width="100%" /></a></p>
+      <p><a href="https://github.com/SeNsXD/Swift-Tab"><img src="assets/projects/swift-tab-hero-v3.jpg" alt="Swift Tab hero preview showing Weather, Digital Wellbeing, Media, Quick Convert, Bluetooth Battery, and live Windows taskbar strip" width="100%" /></a></p>
       <p>Live media controls, weather, Bluetooth battery levels, clipboard history, file shelf, sticky notes, and digital wellbeing — tucked gracefully into your Windows taskbar with light, dark, and system themes.</p>
       <p><a href="https://github.com/SeNsXD/Swift-Tab"><b>Explore Swift Tab &rarr;</b></a> &nbsp;&nbsp;&middot;&nbsp;&nbsp; <a href="https://github.com/SeNsXD/Swift-Tab/releases/latest">Latest Release</a></p>
     </td>
